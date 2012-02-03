@@ -1,3 +1,5 @@
+# Build script wizard
+
 <div id="build-script-wizard">
 <section id="panel-1">
 <p>This tool was created to walk you through using the build script.</p>
