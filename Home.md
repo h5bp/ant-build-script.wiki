@@ -234,6 +234,9 @@ You can check if your CSS files have any issues by running your files through CS
 
     ant build csslint
 
+#### Hooking your assets up to a CDN
+
+Read this [guide by Justin Ribeiro on CDN'ing your build script](http://justinribeiro.com/chronicle/2012/02/06/adding-cdn-path-to-the-html5-boilerplate-build-script/)
 
 ### Advanced Tasks 
 
