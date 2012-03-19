@@ -304,16 +304,11 @@ Now whenever the build script is creating a publish directory for you it will at
 ## Some notes
 
  * The build script makes some assumptions about how your javascript files are sorted. 
-   * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN, and the pngfix is IE6 only.
-   * `/js/mylibs/` has your other javascript libraries and plugins. All files in this directory will be minified (unless they end with `.min.js`) and then concatenated together.
-   * plugins.js and script.js in the `/js/` folder are all yours. These will also be minified and concatenated (after) with the mylibs files.
- * When the build script changes your HTML to reference the new minified script (usually named something like `scripts-002.min.js`) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
+   * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN.
+   * plugins.js and script.js in the `/js/` folder are all yours. These will also be minified and concatenated.
+ * When the build script changes your HTML to reference the new minified script (with an neat 7-character SHA-1 hash) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
  * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.
  * Right now, the build.xml et al all have to be in the `./build/` folder. You can't rename it.
- * so all of mylibs min files go into /libs-xxx.min.js
- * all scripts/*.min.js go into scripts-xxx.min.js
- * and then those get smushed together into scripts-xxx.min.js again.
- * Check out issue [[#165 |https://github.com/h5bp/html5-boilerplate/issues/165]] for everything that's planned for next version.
  * Although not officially supported, it is possible to set the publish directory to a relative path outside the project folder. This is useful for generating a snapshot onto a staging server, for instance. In order to do so, set the publish directory to a path relative to the project: `dir.publish = ../mysite/`. Then tell the htmlcompressor script to put the files back where it found them, instead of defining a specific directory. In build.xml, this line `<mapper type="glob" from="*" to="../${dir.publish}/*"/>` becomes this line `<mapper type="glob" from="*" to="*"/>`.
  * Intermediate stages are stored in a new intermediate folder, and only files that should be published are copied into the publish folder.
  * Files are not deleted at the beginning of every build, and files that have already been processed will not be reprocessed unless the source has changed.
