@@ -80,7 +80,9 @@ You can now add multiple stylesheets to the project (defined in the `project.pro
 
 Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
 
-All script files that are added within these two lines: `<!-- scripts concatenated and minified via ant build script-->` and `<!-- end scripts-->` will be concatenated and minimized. If you do not wish a script file to be concatenated and minimized, you should link to it outside of those two lines. 
+All script files that are added within these two lines: `<!-- scripts concatenated and minified via ant build script-->` and `<!-- end scripts-->` will be concatenated and minimized. That's it. The build script now pareses through the script tags in that block and concatenates them in order. That's very cool.  
+
+If you do not wish a script file to be concatenated and minimized, you should link to it outside of those two lines. 
 
 We have also added the ability to define 'environments' for the build process. The original targets still exist, and run the same functions, however each target now has a prod, test and dev environment too. 
 
@@ -242,39 +244,6 @@ Read this [guide by Justin Ribeiro on CDN'ing your build script](http://justinri
 
 The following require a bit more work, often touching on editing or creating tasks in the build.xml itself
 
-
-### Controlling the order of JavaScript
-
-If you want to concatenate several JavaScript files and the order is important then you can replace the wildcard based concat with specific file names. It's more work, but hopefully you won't have to tweak  this too often. 
-
-For example, the JavaScript task (around line 445) will go from: 
-
-
-```xml
-    <target name="-js.main.concat" depends="-load-build-info" description="(PRIVATE) Concatenates the JS files in dir.js">
-        <echo message="Concatenating Main JS scripts..."/>
-        <concat destfile="./${dir.publish}/${dir.js}/scripts-${build.number}.js">
-            <fileset dir="./${dir.publish}/">
-                <include name="**/${dir.js.main}/*.min.js"/>
-                <exclude name="**/${dir.js.mylibs}/*.js"/>
-                <exclude name="**/${dir.js.libs}/*.js"/>
-            </fileset>      
-        </concat>
-    </target>
-```
-to this:
-
-```xml
-    <!-- JAVASCRIPT -->
-    <target name="-js.main.concat" depends="-load-build-info" description="(PRIVATE) Concatenates the JS files in dir.js">
-        <echo message="Concatenating Main JS scripts..."/>
-        <concat destfile="./${dir.publish}/${dir.js}/scripts-${build.number}.js">
-<!--Add one entry for every file-->
-	        <fileset file="./${dir.publish}/${dir.js}/plugins.js" />
-      		<fileset file="./${dir.publish}/${dir.js}/script.js" />
-        </concat>
-    </target>
-```
 
 ## (new) Inlining @imports
 
