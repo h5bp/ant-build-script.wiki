@@ -161,7 +161,7 @@ To solve this issue, you could use the syntax below:
 file.exclude = **/*.scss
 ```
 
-#### Support for Modules [modules]
+#### Support for Modules
 
 The build script by default will concatenate and compress all the Javascript code not in the /js/libs folder and create a mangled file name for the now-combined Javascript file.  This is for cache-busting purposes, i.e. you can configure your web server to cache this file on the clients for efficiency.  This is a really great thing because users won't have to ever download that file again.  But what if you change your code?  If you do, the build script will generate a different mangled file name so users will pick up your latest-greatest work.
 
