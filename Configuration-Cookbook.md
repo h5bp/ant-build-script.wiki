@@ -56,3 +56,21 @@ To solve this issue, you could use the syntax below:
 file.exclude = **/*.scss
 ```
 
+## Hooking your assets up to a CDN
+
+Read this [guide by Justin Ribeiro on CDN'ing your build script](http://justinribeiro.com/chronicle/2012/02/06/adding-cdn-path-to-the-html5-boilerplate-build-script/)
+
+## Easy VCS-based deployment
+
+Check out the entire repo incl the `build/` folder onto your server. 
+
+Then go into `build/` and run ant.
+
+Then drop this into the top of your .htaccess:
+
+    RewriteEngine On
+    RewriteCond $1 !^yourapp/publish/
+    RewriteRule ^(.*)$ yourapp/publish/$1 [L]
+    # and change yourapp to your actual checkout folder name
+
+This allows you to serve a subfolder as if its the root of your site. So now to update production you can just to do a `git pull && cd build && ant build` or what have you, whenever you want it updated.
