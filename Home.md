@@ -301,7 +301,7 @@ To make the build script remove references to your LESS JavsScript from your HTM
 
 The build script will also change the rel attribute of your main stylesheet link to `stylesheet` from `stylesheet/less`.
 
-### Some notes
+## Some notes
 
  * The build script makes some assumptions about how your javascript files are sorted. 
    * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN.
