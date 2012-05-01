@@ -1,5 +1,3 @@
-## Compiling LESS CSS (http://lesscss.org/)
-
 The build script can now optionally compile your LESS code into CSS ready for use on a production site.
 Currently the script will only work on LESS code in your main stylesheet, so if you want to process more than one stylesheet you must use `@import` references in this file.
 
@@ -15,7 +13,7 @@ build.css.less = true
 
 Now when you run ant your LESS code will be compiled, and as it replaces the main stylesheet your code will also be minified and have a new hashed filename.
 
-### Tidying up LESS references in your HTML
+## Tidying up LESS references in your HTML
 
 To make the build script remove references to your LESS JavsScript from your HTML wrap it in a comment block like so.
 
