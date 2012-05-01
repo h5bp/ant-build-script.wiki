@@ -23,15 +23,15 @@ Faster page load times and happy end users :)
 * Runs your JavaScript through a code quality tool (optional)
 
 ##How to Use it
-* [[Wiki Quick Start Guide]]
-* [[Wiki Configuration]]
-* [[Wiki Configuration Cookbook]]
-* [[Wiki Support for Modules]]
-* [[Wiki JSHint, JSlint and CSSLint]]
-* [[Wiki Inlining Imports]]
-* [[Wiki Compiling LESS CSS]]
-* [[Wiki Platform]]
-* [[Wiki Notes]]
-* [[Wiki Troubleshooting]]
+* [[Quick Start Guide]]
+* [[Configuration]]
+* [[Configuration Cookbook]]
+* [[Support for Modules]]
+* [[JSHint, JSlint and CSSLint]]
+* [[Inlining Imports]]
+* [[Compiling LESS CSS]]
+* [[Platform]]
+* [[Notes]]
+* [[Troubleshooting]]
 
 <img src="http://html5boilerplate.com/img/chart.png">
