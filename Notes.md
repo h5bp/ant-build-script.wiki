@@ -1,0 +1,11 @@
+
+ * The build script makes some assumptions about how your javascript files are sorted. 
+   * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN.
+   * plugins.js and script.js in the `/js/` folder are all yours. These will also be minified and concatenated.
+ * When the build script changes your HTML to reference the new minified script (with an neat 7-character SHA-1 hash) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
+ * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.
+ * Right now, the build.xml et al all have to be in the `./build/` folder. You can't rename it.
+ * Although not officially supported, it is possible to set the publish directory to a relative path outside the project folder. This is useful for generating a snapshot onto a staging server, for instance. In order to do so, set the publish directory to a path relative to the project: `dir.publish = ../mysite/`. Then tell the htmlcompressor script to put the files back where it found them, instead of defining a specific directory. In build.xml, this line `<mapper type="glob" from="*" to="../${dir.publish}/*"/>` becomes this line `<mapper type="glob" from="*" to="*"/>`.
+ * Intermediate stages are stored in a new intermediate folder, and only files that should be published are copied into the publish folder.
+ * Files are not deleted at the beginning of every build, and files that have already been processed will not be reprocessed unless the source has changed.
+ * Versioned files are referenced by a SHA-1 hash of the content rather than a build number. This means that changing your HTML and rebuilding will not cause your users to redownload the same CSS and Javascript, and a reverted change may cause users to use a copy that was previously downloaded. It may be better to use only part of the hash so the HTTP request is shorter.
