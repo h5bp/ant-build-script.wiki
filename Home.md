@@ -22,8 +22,6 @@ Faster page load times and happy end users :)
 * Remove unneeded references from HTML (like a root folder favicon)
 * Runs your JavaScript through a code quality tool (optional)
 
-<img src="http://html5boilerplate.com/img/chart.png">
-
 ##How to Use it
 * [[Wiki Quick Start Guide]]
 * [[Wiki Configuration]]
@@ -35,3 +33,5 @@ Faster page load times and happy end users :)
 * [[Wiki Platform]]
 * [[Wiki Notes]]
 * [[Wiki Troubleshooting]]
+
+<img src="http://html5boilerplate.com/img/chart.png">
