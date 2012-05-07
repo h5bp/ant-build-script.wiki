@@ -15,7 +15,7 @@ Now when you run ant your LESS code will be compiled, and as it replaces the mai
 
 ## Tidying up LESS references in your HTML
 
-To make the build script remove references to your LESS JavsScript from your HTML wrap it in a comment block like so.
+To make the build script remove references to your LESS JavaScript from your HTML wrap it in a comment block like so.
 
 ```html
 <!-- less script -->
