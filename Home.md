@@ -33,4 +33,4 @@ Faster page load times and happy end users :)
 * [[Notes]]
 * [[Troubleshooting]]
 
-<img src="http://html5boilerplate.com/img/chart.png">
+<img src="http://html5boilerplate.com/img/chart.png" alt="Page Weight Impact Chart">
