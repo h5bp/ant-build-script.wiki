@@ -3,7 +3,7 @@
 ## If you're on Mac or Linux...
 
 You've got all your dependencies pre-installed, likely. You _may_ need a `yum install ant-contrib` or what have you.
-On Mac , people using ports can run the following command `port install ant-contrib`. (For `brew` look [here](http://www.calvinfroedge.com/installing-apache-ant-with-homebrew-on-mac-os-x/).)
+On Mac , people using ports can run the following command `port install ant-contrib`. 
 
 ## If you're on Windows...
 
