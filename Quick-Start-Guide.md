@@ -2,8 +2,11 @@
 
 ## If you're on Mac or Linux...
 
-You've got all your dependencies pre-installed, likely. You _may_ need a `yum install ant-contrib` or what have you.
-On Mac , people using ports can run the following command `port install ant-contrib`. 
+You've got all your dependencies pre-installed, likely. You need to install ant-contrib to get the build script working.
+
+On Linux use `yum install ant-contrib`.
+
+On Mac, install [MacPorts](http://www.macports.org/install.php) and then do `sudo port install ant-contrib`. 
 
 ## If you're on Windows...
 
