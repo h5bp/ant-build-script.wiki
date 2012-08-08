@@ -1,5 +1,13 @@
 ## Requirements
 
+You must wrap any scripts to concatenate in a pair of specially constructed comments. These look like this:
+
+```html
+    <!-- scripts concatenated and minified via build script -->
+    <script src="js/plugins.js"></script>
+    <script src="js/main.js"></script>
+    <!-- end scripts -->
+```
 ## If you're on Mac or Linux...
 
 You've got all your dependencies pre-installed, likely. You need to install ant-contrib to get the build script working.
