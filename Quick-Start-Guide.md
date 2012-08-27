@@ -1,6 +1,6 @@
 ## Requirements
 
-You must wrap any scripts to concatenate in a pair of specially constructed comments. These look like this:
+**You must wrap any scripts to concatenate in a pair of specially constructed comments. These look like this:**
 
 ```html
     <!-- scripts concatenated and minified via build script -->
