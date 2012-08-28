@@ -21,6 +21,7 @@ Faster page load times and happy end users :)
 * Runs your CSS through a code quality tool, CSSLint (optional)
 * Cache-busting support for a module directory
 * Optionally precompile LESS formatted CSS
+* Optionally precompile SASS formatted CSS
 * Optionally output JSDOC3 documentation
 
 ##How to Use it
