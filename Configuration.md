@@ -1,4 +1,3 @@
-
 You can override what folders and files you want to operate on in `project.properties`. All the default configuration is in `default.properties`. 
 
 You might also need to dig into the `build.xml` to make stuff happen. It might look a little scary, but, trust us, it used to be much scarier! ;)
@@ -7,7 +6,7 @@ You can now add multiple stylesheets to the project (defined in the `project.pro
 
 Adding new 'pages' (html, php, etc) is handled in the same way and the script should iterate through any files listed here and update the css / javascript references as per the original script
 
-All script files that are added within these two lines: `<!-- scripts concatenated and minified via ant build script-->` and `<!-- end scripts-->` will be concatenated and minimized. That's it. The build script now pareses through the script tags in that block and concatenates them in order. That's very cool.  
+All script files that are added within these two lines: `<!-- scripts concatenated and minified via ant build script-->` and `<!-- end scripts -->` will be concatenated and minimized. That's it. The build script now pareses through the script tags in that block and concatenates them in order. That's very cool.  
 
 If you do not wish a script file to be concatenated and minimized, you should link to it outside of those two lines. 
 
