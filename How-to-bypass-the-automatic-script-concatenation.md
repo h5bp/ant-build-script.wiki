@@ -2,7 +2,7 @@ To bypass the automatic script concatenation in cases where you have a dynamic p
 
 As of this writing the code is [at lines 453 through 497](https://github.com/h5bp/ant-build-script/blob/master/build.xml#L453-L497)
 
-All you need to do is uncomment the alternative task and addd your files, in order, as children of the ```<filelist>``` element. For example:
+All you need to do is uncomment the alternative task and add your files, in order, as children of the ```<filelist>``` element. For example:
 
 ```xml
     <target name="-js.main.concat" depends="-js.all.minify" description="(PRIVATE) Concatenates the JS files in dir.js">
