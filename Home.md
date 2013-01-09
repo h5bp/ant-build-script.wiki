@@ -34,6 +34,5 @@ Faster page load times and happy end users :)
 * [[Compiling LESS CSS]]
 * [[Platform]]
 * [[Notes]]
+* [[How to bypass the automatic script concatenation]]
 * [[Troubleshooting]]
-
-<img src="http://html5boilerplate.com/img/chart.png" alt="Page Weight Impact Chart">
