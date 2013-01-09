@@ -24,3 +24,6 @@ This is because versions of Ant prior to 1.8.2 do not support the overwrite="no"
 
 You will need to either upgrade to a later version of Ant or remove all of the occurrences of overwrite="no" from the build.xml file.
 
+---
+
+If you're using dynamic paths to source your script files, you need to [bypass the automatic script concatenation](How-to-bypass-the-automatic-script-concatenation)
