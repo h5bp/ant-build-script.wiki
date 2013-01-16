@@ -2,9 +2,9 @@
 
 ### Splitting style.css
 
-Running the ant command `ant css-split` from the build directory will split the monolithic style.css file that you're familiar with into multiple css files.  It then renames itself to style.css.orig and creates a new style.css that @imports the newly split files.  
+Running the ant command `ant css-split` from the build directory will split the monolithic mian.css file that you're familiar with into multiple css files.  It then renames itself to main.css.orig and creates a new main.css that @imports the newly split files.  
 
-This is done via special marker comments (ex: `==|== filename ====`), so if you're merging from a personal version of style.css, make sure to include these markers.
+This is done via special marker comments (ex: `/*==|== filename ====*/` would produce `@import url(filename.css);`), so if you're merging from a personal version of main.css, make sure to include these markers.
 
 If everything went correctly you should see no difference in the behavior of your pages.  The browser should follow the @import directives and load all your CSS.
 
