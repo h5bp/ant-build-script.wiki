@@ -27,3 +27,7 @@ You will need to either upgrade to a later version of Ant or remove all of the o
 ---
 
 If you're using dynamic paths to source your script files, you need to [bypass the automatic script concatenation](How-to-bypass-the-automatic-script-concatenation)
+
+---
+
+If you get a java exception during js.minify, please see [this thread and note](https://github.com/h5bp/ant-build-script/issues/9#issuecomment-12547925). Basically you need to recompile one file in the tools directory to use your local version of Java.
