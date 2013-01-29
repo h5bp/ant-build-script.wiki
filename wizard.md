@@ -1,4 +1,4 @@
-# Build script wizard
+# Build script wizard **Needs updating**
 
 <div id="build-script-wizard">
 <section id="panel-1">

@@ -1,3 +1,5 @@
+#**(needs updating)**
+
 You can override what folders and files you want to operate on in `project.properties`. All the default configuration is in `default.properties`. 
 
 You might also need to dig into the `build.xml` to make stuff happen. It might look a little scary, but, trust us, it used to be much scarier! ;)

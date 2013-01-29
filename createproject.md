@@ -1,4 +1,4 @@
-# createproject.sh
+# createproject.sh **(needs updating)**
 
 ## Setup
 

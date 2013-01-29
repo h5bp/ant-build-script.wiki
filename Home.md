@@ -1,6 +1,6 @@
 # The build script
 
-The build script is a tool that optimizes your code for production use on the web.
+The build script is a tool that optimizes your code for production use on the web. It's designed to work with HTML5 Boilerplate, but if you're working with another format you should be able to use these tasks as the basis for your own custom build scripts.
 
 ## Why use it?
 
@@ -11,7 +11,7 @@ Faster page load times and happy end users :)
 * Combines and minifies javascript (via Closure Compiler)
 * Inlines stylesheets specified using `@import` in your CSS
 * Combines and minifies CSS (using YUI Compressor)
-* Optimizes JPGs and PNGs (with jpegtran & optipng)
+* Optimizes JPGs and PNGs (with jpegtran, advpng & optipng)
 * Basic to aggressive html minification (via htmlcompressor)
 * Revises the file names of your assets so that you can use heavy caching (1 year expires).
 * Updates your HTML to reference these new hyper-optimized CSS + JS files
@@ -23,6 +23,8 @@ Faster page load times and happy end users :)
 * Optionally precompile LESS formatted CSS
 * Optionally precompile SASS formatted CSS
 * Optionally output JSDOC3 documentation
+* Optionally convert your JPGs to progressive JPGs
+
 
 ##How to Use it
 * [[Quick Start Guide]]
