@@ -16,7 +16,7 @@
   <script src="js/plugins.js"></script>
   <script src="js/main.js"></script>
   <!-- //-end- concat_js -->
-
+```
 ## If you're on Mac or Linux...
 
 You've got all your dependencies pre-installed, likely. You need to install ant-contrib to get the build script working.
