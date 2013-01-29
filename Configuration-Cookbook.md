@@ -1,4 +1,4 @@
-#**(needs updating)**
+**(needs updating)**
 
 The following outlines some basic (and not so basic) tasks that you might need to accomplish when using the build script. 
 
