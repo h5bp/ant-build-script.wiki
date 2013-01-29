@@ -26,6 +26,7 @@ Faster page load times, improved workflow and happy end users :)
 * Optionally precompile SASS formatted CSS
 * Optionally output JSDOC3 documentation
 * Optionally convert your JPGs to progressive JPGs
+* Optionally validates your HTML
 
 
 ##How to Use it
