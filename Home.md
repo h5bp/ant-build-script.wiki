@@ -27,6 +27,7 @@ Faster page load times, improved workflow and happy end users :)
 * Optionally output JSDOC3 documentation
 * Optionally convert your JPGs to progressive JPGs
 * Optionally validates your HTML
+* Optionally set your script to use `async` or `defer`
 
 
 ##How to Use it
