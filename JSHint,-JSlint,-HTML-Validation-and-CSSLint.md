@@ -14,3 +14,10 @@ Note that these targets are set to exclude any JavaScript files ending in ".min.
 You can check if your CSS files have any issues by running your files through CSSLint and detecting potential problems (note that CSSLint parser is not perfect and has [bugs](https://github.com/nzakas/parser-lib/issues)). Build failure when running these targets only means that errors were found during the quality check of your stylesheet. To run, use:
 
     ant build csslint
+
+## HTML Validation
+
+You can check if your HTML files have issues. From the build folder, simply run 
+
+    ant validate
+
