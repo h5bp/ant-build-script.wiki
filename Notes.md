@@ -1,6 +1,7 @@
+**needs updating**
 
  * The build script makes some assumptions about how your javascript files are sorted. 
-   * `/js/libs/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN.
+   * `/js/vendor/` contains files from boilerplate. These are minified but not concatenated with others. Modernizr should be alone in the head. jQuery might be pulled off the CDN.
    * plugins.js and script.js in the `/js/` folder are all yours. These will also be minified and concatenated.
  * When the build script changes your HTML to reference the new minified script (with an neat 7-character SHA-1 hash) it looks for some HTML comments which refer to the beginning and end of the script block. Currently it looks for `<!-- scripts concatenated ` and `<!-- end scripts-->`. If you change or strip these comments, the build script will kinda die. :)
  * It likes your filename extensions to be lowercase. Some things might be skipped if you use a `.JPG` extension, for example.

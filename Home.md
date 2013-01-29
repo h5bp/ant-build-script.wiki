@@ -1,10 +1,12 @@
-# The build script
+# The H5BP Ant Build Script
 
-The build script is a tool that optimizes your code for production use on the web. It's designed to work with HTML5 Boilerplate, but if you're working with another format you should be able to use these tasks as the basis for your own custom build scripts.
+The Ant Build Script is a tool that optimizes your code for production use on the web. 
+
+It's designed to work with HTML5 Boilerplate with minimal coniguration, but it's also here to serve as a rich source of Ant tasks you can use as the basis for your own custom build scripts.
 
 ## Why use it?
 
-Faster page load times and happy end users :)
+Faster page load times, improved workflow and happy end users :)
 
 ## What it does
 
@@ -28,13 +30,17 @@ Faster page load times and happy end users :)
 
 ##How to Use it
 * [[Quick Start Guide]]
+* [[Platform]]
+* [[Detailed Ant Installation Instructions]] Windows
 * [[Configuration]]
 * [[Configuration Cookbook]]
 * [[Support for Modules]]
 * [[JSHint, JSlint and CSSLint]]
 * [[Inlining Imports]]
 * [[Compiling LESS CSS]]
-* [[Platform]]
 * [[Notes]]
+* [[createproject]]
+* [[install]]
 * [[How to bypass the automatic script concatenation]]
 * [[Troubleshooting]]
+* [[wizard]]

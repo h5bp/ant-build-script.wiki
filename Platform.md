@@ -1,4 +1,4 @@
-## Platforms
+## Platforms **(needs updating)**
 
 It should work fine on Windows, Mac and Linux. We are committed to this working cross-platform.
 
