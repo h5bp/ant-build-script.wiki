@@ -37,7 +37,7 @@ Faster page load times, improved workflow and happy end users :)
 * [[Configuration]]
 * [[Configuration Cookbook]]
 * [[Support for Modules]]
-* [[JSHint, JSlint and CSSLint]]
+* [[JSHint, JSlint, HTML Validation and CSSLint]]
 * [[Inlining Imports]]
 * [[Compiling LESS CSS]]
 * [[Notes]]
