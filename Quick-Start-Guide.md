@@ -2,7 +2,7 @@
 
 **You must wrap any scripts to concatenate in a pair of specially constructed comments. These look like this:**
 
-*legacy version (pre 1.0)*
+*legacy version (pre 1.0)* ([[What version are you running?]])
 ```html
     <!-- scripts concatenated and minified via build script -->
     <script src="js/plugins.js"></script>
@@ -30,15 +30,23 @@ On Mac, install [MacPorts](http://www.macports.org/install.php) and then do `sud
 
 ## If you're on Windows...
 
-* Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough).
-* Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
-* For detailed information on installing Ant for Windows, see this [[step-by-step command line instruction by Nicholas Zakas|http://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/]] or [[our own point and click version-complete with screen shots|Detailed-Ant-Installation-Instructions]]
+- Get the [[Java JDK|http://www.oracle.com/technetwork/java/javase/downloads/index.html]] (JRE isn't enough).
+- Get [[WinAnt|http://code.google.com/p/winant/]] and point the installer to `Program Files/Java/jre6/bin/`
+- For detailed information on installing Ant for Windows, see:
+ - [[step-by-step command line instruction by Nicholas Zakas|http://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/]] 
+ - [[Our own point and click version-complete with screen shots|Detailed-Ant-Installation-Instructions]]
 
 ## Using the Build Script
 
-* 1) Mac users, open the application "Terminal".  Windows users, open command line interface by doing Start Menu > Run > `cmd.exe`.  However, Windows users, we created a friendly `runbuildscript.bat` file for you if you'd like to avoid the command line and navigate to the build directory within your project. 
+* 1) Mac users, open the application "Terminal".  
 
-For those of you new to terminal or command line, use the change directory command followed by the directory path. for example...
+Windows users you can open command line interface by doing Start Menu > Run > `cmd.exe` 
+
+Alternatively, on Windows 7, you can open the PowerShell application or, if you chose the right option when installing Git, Git Bash. 
+
+Windows users, we also created a friendly `runbuildscript.bat` file for you if you'd like to avoid the command line and navigate to the build directory within your project. 
+
+For those of you new to terminal or command line, use the change directory command followed by the directory path. For example...
 
     cd sites/your-site/build/
 
@@ -52,7 +60,7 @@ The H5BP build script will begin to run and compress your files.  At the very en
 
 * 3) Now, look in your H5BP project folder and see that there is a newly created "publish" directory within your project.  Inside, you will find your minified CSS, JS and along with duplicates of the files from your original directory. This new set of files within "publish" is your production code.  The site should look and function the same in browser as it did before, but only now faster!
 
-> Note: If your new pages do not render in browser the same as they did before your ran the build script, visit the Troubleshooting section below.
+> Note: If your new pages do not render in browser the same as they did before your ran the build script, visit the [[troubleshooting]] page.
 
 ## Going Further
 
