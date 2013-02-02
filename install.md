@@ -1,6 +1,8 @@
 # Add the build script to your project
 
-There is nothing stopping you from manually dropping the build script in to your HTML5 Boilerplate project inside a build folder. However, if you'd like to merge it into your main repository and preserve the build script commit history, please follow this workflow: 
+There is nothing stopping you from manually dropping the build script files in to your HTML5 Boilerplate project inside a `build` folder. For most people this is actually enough.
+
+However, if you'd like to merge it into your main HTML5 Boilerplate repository while still preserving the build script commit history, (and the ability to update), please follow this workflow: 
 
 ```
 # Move into your project's git repository
