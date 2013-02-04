@@ -1,7 +1,5 @@
 ## Inlining @imports 
 
-**Needs updating**
-
 This page outlines the method used to split out your CSS files and then use the Ant Build Script to reimport them into a single file. 
 
 ### Splitting style.css
