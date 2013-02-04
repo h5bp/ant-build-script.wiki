@@ -22,41 +22,6 @@ To make the build script output files that reference the correct url `/wp-conten
 
 Almost every project that uses the build script will need to add/delete or move files and folders from the build script. In the simplest cases this can be achieved by editing the `project.properties` file included in `build/config/`
 
-#### Moving and renaming folders
-
-For something as simple as changing the name of the CSS directory from "css" to "styles" add the following to the "Directory Structure" section
-
-     # Directory Structure
-     #
-     # Override any directory paths specific to this project
-     #
-     dir.css	= styles
-
-Some folks like to park static assets in a separate folder to segregate them out from the rest of the application code. If, for example, you wanted to move all of your static files to a folder named "_assets", your Directory Structure section would look something like this:
-
-     # Directory Structure
-     #
-     # Override any directory paths specific to this project
-     #
-     dir.js = _assets/js
-     dir.css = _assets/css
-     dir.images = _assets/images
-
-#### configure deep nested files
-
-There is a special syntax one could use to include or exclude deep nested files in config.
-
-For example, if you put compass source files inside css/src/ folder. but if you are using a setting like the one below, the build script still includes scss files in the build result.
-
-```
-file.exclude = *.scss
-```
-
-To solve this issue, you could use the syntax below:
-
-```
-file.exclude = **/*.scss
-```
 
 ## Hooking your assets up to a CDN
 
