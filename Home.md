@@ -2,7 +2,7 @@
 
 The Ant Build Script is a tool that optimizes your code for production use on the web. 
 
-It's designed to work with HTML5 Boilerplate with minimal coniguration, but it's also here to serve as a rich source of Ant tasks you can use as the basis for your own custom build scripts.
+It's designed to work with HTML5 Boilerplate with minimal configuration, but it's also here to serve as a rich source of Ant tasks you can use as the basis for your own custom build scripts.
 
 ## Why use it?
 
