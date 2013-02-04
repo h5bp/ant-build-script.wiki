@@ -65,3 +65,19 @@ To solve this issue, you could use the syntax below:
 file.exclude = **/*.scss
 ```
 
+## Easy VCS-based deployment
+
+Check out the entire repo including the `build/` folder onto your server. 
+
+Then go into `build/` and run `ant build` (or your target of choice.)
+
+Then drop this into the top of your .htaccess:
+
+    RewriteEngine On
+    RewriteCond $1 !^yourapp/publish/
+    RewriteRule ^(.*)$ yourapp/publish/$1 [L]
+    # where 'yourapp' is your actual checkout folder name
+
+This allows you to serve a subfolder as if its the root of your site. 
+
+To update production you would do something like `git pull && cd build && ant build` to update from your repo, change into your build folder and run ant to update production.
