@@ -35,6 +35,7 @@ Faster page load times, improved workflow and happy end users :)
 * [[Platform]]
 * [[Detailed Ant Installation Instructions]] Windows
 * [[Configuration]]
+* [[Environments]]
 * [[Configuration Cookbook]]
 * [[Support for Modules]]
 * [[JSHint, JSlint, HTML Validation and CSSLint]]
