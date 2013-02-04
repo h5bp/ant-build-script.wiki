@@ -1,5 +1,3 @@
-**needs updating**
-
 Build Script users - On occasion, your site may not render in browser exactly as it did using the original code.  In this case, you may have poorly constructed JavaScript or CSS in your original directory.  Oftentimes, plugins are to blame.
 
 * Debug in your browser developer tool of choice.
