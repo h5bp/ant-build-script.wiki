@@ -45,4 +45,3 @@ Faster page load times, improved workflow and happy end users :)
 * [[install]]
 * [[How to bypass the automatic script concatenation]]
 * [[Troubleshooting]]
-* [[wizard]]
