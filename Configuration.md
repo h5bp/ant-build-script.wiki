@@ -48,7 +48,7 @@ Some folks like to park static assets in a separate folder to segregate them out
      dir.js = _assets/js
      dir.css = _assets/css
      dir.images = _assets/images
-````
+```
 ## Configure deeply nested files
 
 There is a special syntax one could use to include or exclude deep nested files in config.
