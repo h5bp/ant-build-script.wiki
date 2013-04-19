@@ -7,7 +7,7 @@ You can override what folders and files you want to operate on in `project.prope
 Adding new 'pages' (html, php, etc) is handled by adding files to the `file.pages` property
 
 ##Script concatenation
-This is mentioned elsewhere, but it's important to we're going to repeat it. 
+This is mentioned elsewhere, but it's important so we're going to repeat it. 
 
 You must wrap any scripts to concatenate in a pair of specially constructed comments. These look like this:
 
