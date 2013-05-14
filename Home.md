@@ -1,8 +1,9 @@
-# The H5BP Ant Build Script
-
 The Ant Build Script is a tool that optimizes your code for production use on the web. 
 
 It's designed to work with HTML5 Boilerplate with minimal configuration, but it's also here to serve as a rich source of Ant tasks you can use as the basis for your own custom build scripts.
+
+##Compatibility
+While it should work with any version of HTML5 Boilerplate (with varying degrees of intervention) v1.0 of the Build Script was developed and tested against v4.0 of HTML5 Boilerplate. 
 
 ## Why use it?
 
@@ -26,8 +27,6 @@ Faster page load times, improved workflow and happy end users :)
 * Optionally precompile SASS formatted CSS
 * Optionally output JSDOC3 documentation
 * Optionally convert your JPGs to progressive JPGs
-* Optionally validates your HTML
-* Optionally set your script to use `async` or `defer`
 
 
 ##How to Use it
@@ -35,9 +34,9 @@ Faster page load times, improved workflow and happy end users :)
 * [[Platform]]
 * [[Detailed Ant Installation Instructions]] Windows
 * [[Configuration]]
-* [[Environments]]
+* [[Configuration Cookbook]]
 * [[Support for Modules]]
-* [[JSHint, JSlint, HTML Validation and CSSLint]]
+* [[JSHint, JSlint and CSSLint]]
 * [[Inlining Imports]]
 * [[Compiling LESS CSS]]
 * [[Notes]]
@@ -45,3 +44,4 @@ Faster page load times, improved workflow and happy end users :)
 * [[install]]
 * [[How to bypass the automatic script concatenation]]
 * [[Troubleshooting]]
+* [[wizard]]
