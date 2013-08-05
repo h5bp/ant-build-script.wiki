@@ -16,7 +16,7 @@ following packages:
 Using [MacPorts](http://www.macports.org/), install the following
 packages:
 
-    port install jpeg optipng advancecomp 
+    sudo port install jpeg optipng advancecomp 
 
 #### On Ubuntu
 
